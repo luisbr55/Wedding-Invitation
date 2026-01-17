@@ -1,0 +1,30 @@
+body {
+  font-family: "Times New Roman", serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f8f5f0;
+  text-align: center;
+}
+
+.invitation {
+  background-color: #fff;
+  border: 2px solid gold;
+  padding: 20px;
+  width: 350px;
+  border-radius: 25px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+}
+h2 {
+  color: goldenrod;
+  font-size: 22px;
+}
+.names {
+  font-family: "Dancing Script", cursive;
+  font-size: 26px;
+}
+p {
+  font-size: 18px;
+  color: #5a4d3f;
+}
